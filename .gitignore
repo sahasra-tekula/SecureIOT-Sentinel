@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+!.env.example
+node_modules/
+dist/
+backend/data/
+*.log
+artifacts/
+.impeccable/config.local.json
+esp32_firmware/secureiot_sentinel/config.h
+esp32_firmware/**/build/
+

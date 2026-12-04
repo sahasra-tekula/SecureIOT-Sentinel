@@ -1,0 +1,8 @@
+fastapi==0.141.1
+uvicorn[standard]==0.52.1
+pydantic>=2.12,<3
+httpx==0.28.1
+python-dotenv==1.2.2
+pytest==8.4.2
+websockets==17.0.1
+
